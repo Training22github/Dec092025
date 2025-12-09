@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="2" failed="1" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[TestCase1 Title Assertion Pass]]>
+    </line>
+    <line>
+      <![CDATA[TestCase2 Text Assertion Pass]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-12-09T13:44:13 IST" name="Suite" finished-at="2025-12-09T13:44:39 IST" duration-ms="25906">
+    <groups>
+    </groups>
+    <test started-at="2025-12-09T13:44:13 IST" name="Test1" finished-at="2025-12-09T13:44:39 IST" duration-ms="25906">
+      <class name="TestCase.Test3">
+        <test-method is-config="true" signature="open()[pri:0, instance:TestCase.Test3@36b4fe2a]" started-at="2025-12-09T13:44:25 IST" name="open" finished-at="2025-12-09T13:44:26 IST" duration-ms="728" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="page2(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:TestCase.Test3@36b4fe2a]" started-at="2025-12-09T13:44:26 IST" name="page2" data-provider="Test3" finished-at="2025-12-09T13:44:39 IST" duration-ms="12797" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Rediff.com: News | Rediffmail | Stock Quotes | Rediff Gurus]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Create Account]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Venkatesh]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[vivek7983]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Yippie! The ID you've chosen is available.]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[TestCase2 Text Assertion Pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- page2 -->
+        <test-method is-config="true" signature="close()[pri:0, instance:TestCase.Test3@36b4fe2a]" started-at="2025-12-09T13:44:39 IST" name="close" finished-at="2025-12-09T13:44:39 IST" duration-ms="131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- TestCase.Test3 -->
+      <class name="TestCase.Test2">
+        <test-method is-config="true" signature="open()[pri:0, instance:TestCase.Test2@757acd7b]" started-at="2025-12-09T13:44:21 IST" name="open" finished-at="2025-12-09T13:44:21 IST" duration-ms="670" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="page1(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:TestCase.Test2@757acd7b]" started-at="2025-12-09T13:44:21 IST" name="page1" data-provider="Test2" finished-at="2025-12-09T13:44:25 IST" duration-ms="3797" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Rediff.com: News | Rediffmail | Stock Quotes | Rediff Gurus]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Create Account]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[FormName=user_detail]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:99)
+at org.testng.Assert.failNotEquals(Assert.java:1037)
+at org.testng.Assert.assertTrue(Assert.java:45)
+at org.testng.Assert.assertTrue(Assert.java:55)
+at TestCase.Test2.page1(Test2.java:32)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:794)
+at org.testng.TestRunner.run(TestRunner.java:596)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+at org.testng.TestNG.runSuites(TestNG.java:1063)
+at org.testng.TestNG.run(TestNG.java:1031)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- page1 -->
+        <test-method is-config="true" signature="close()[pri:0, instance:TestCase.Test2@757acd7b]" started-at="2025-12-09T13:44:25 IST" name="close" finished-at="2025-12-09T13:44:25 IST" duration-ms="124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- TestCase.Test2 -->
+      <class name="TestCase.Test1">
+        <test-method is-config="true" signature="open()[pri:0, instance:TestCase.Test1@2898ac89]" started-at="2025-12-09T13:44:14 IST" name="open" finished-at="2025-12-09T13:44:19 IST" duration-ms="5657" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method signature="verification(java.lang.String,java.lang.String)[pri:0, instance:TestCase.Test1@2898ac89]" started-at="2025-12-09T13:44:19 IST" name="verification" data-provider="Test1" finished-at="2025-12-09T13:44:21 IST" duration-ms="1377" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Rediff.com: News | Rediffmail | Stock Quotes | Rediff Gurus]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Rediff.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[TestCase1 Title Assertion Pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verification -->
+        <test-method is-config="true" signature="close()[pri:0, instance:TestCase.Test1@2898ac89]" started-at="2025-12-09T13:44:21 IST" name="close" finished-at="2025-12-09T13:44:21 IST" duration-ms="120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- TestCase.Test1 -->
+    </test> <!-- Test1 -->
+  </suite> <!-- Suite -->
+</testng-results>
